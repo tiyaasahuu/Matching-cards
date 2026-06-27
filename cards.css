@@ -1,0 +1,60 @@
+*{
+  box-sizing: border-box;
+}
+
+body{
+  margin: 20px 0;
+  background: #fff;
+}
+
+.grid{
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+}
+
+.card{
+  margin: 5px;
+  position: relative;
+  transition: all 0.4s linear;
+  transform-style: preserve-3d;
+}
+
+.card,
+.back,
+.front{
+  height: 150px;
+  width: 150px;
+}
+
+.back,
+.front{
+  position: absolute;
+  backface-visibility: hidden;
+}
+
+.front{
+  background: url('./img/question.gif');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: contain;
+}
+
+.back{
+  transform: rotateY(180deg);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+.selected{
+ border: 4px solid black;
+  transform: rotateY(180deg);
+}
+
+.match .front{
+  border: 4px solid black;
+  background-image: none !important;
+}
